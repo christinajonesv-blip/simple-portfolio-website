@@ -1,0 +1,214 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "Young Serif", serif;
+}
+
+.container {
+    padding: 50px;
+}
+
+/* Section One */
+
+.section-one {
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+.section-one__name {
+    font-size: 60px;
+}
+
+.section-one__role {
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.section-one__contact {
+    display: inline-block;
+    background-color: orangered;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+
+/* Section Two */
+
+.section-two {
+    margin-top: 20px;
+}
+
+.section-two__title {
+    font-size: 30px;
+}
+
+.section-two__description {
+    margin-top: 10px;
+}
+
+
+/* Section Three */
+
+.section-three {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.section-three__one {
+    background-color: #646cff;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.section-three__two {
+    background-color: orange;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.section-three li {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.section-three h2 {
+    margin-bottom: 10px;
+}
+/* Add this at the end of your style.css file */
+
+/* Footer */
+
+.footer {
+    background-color: #2b2f33;
+    color: #ffffff;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.footer p {
+    margin-top: 5px;
+}
+
+.footer a {
+    color: #4da6ff;
+    text-decoration: underline;
+}
+
+.footer a:hover {
+    color: #80bfff;
+}
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Young Serif", serif;
+}
+
+.container {
+    padding: 50px;
+}
+
+/* Section One */
+
+.section-one {
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+.section-one__name {
+    font-size: 60px;
+}
+
+.section-one__role {
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.section-one__contact {
+    display: inline-block;
+    background-color: orangered;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+/* Contact Form */
+
+.contact-form {
+    margin-top: 20px;
+    padding: 20px 0;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    font-family: "Young Serif", serif;
+}
+
+.form-group textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+.submit-btn {
+    background-color: orangered;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: "Young Serif", serif;
+}
+
+.submit-btn:hover {
+    opacity: 0.9;
+}
+
+/* Footer */
+
+.footer {
+    background-color: black;
+    color: #ffffff;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.footer p {
+    margin-top: 5px;
+}
+
+.footer a {
+    color: #4da6ff;
+    text-decoration: underline;
+}
+
+.footer a:hover {
+    color: #80bfff;
+}
